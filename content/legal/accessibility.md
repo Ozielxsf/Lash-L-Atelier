@@ -77,7 +77,7 @@ possible, include the page address (URL), a description of the issue, and the br
 assistive technology you were using:
 
 - **Email:** luvlashlatelier@gmail.com
-- **Phone:** (724) 467-3479
+- **Phone:** (412) 313-7987
 - **Address:** 26 Campbell Street, Avella, PA 15312
 
 We aim to respond to accessibility feedback promptly and to resolve valid issues as quickly as

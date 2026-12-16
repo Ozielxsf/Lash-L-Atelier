@@ -16,7 +16,7 @@
 | **Trade** | Lash extensions, brows, facials, red light therapy (licensed estheticians) |
 | **Owner** | Lisa (Owner & Founder) — surname not supplied |
 | **Where** | 26 Campbell Street, Avella, PA 15312 (Washington County) — the city was first set as Hickory; corrected to Avella by Oziel, 11 Oct 2026 (15312 is Avella's ZIP) |
-| **Phone** | (724) 467-3479 |
+| **Phone** | (412) 313-7987 — changed from (724) 467-3479 (Oziel, Dec 2026); `siteConfig.phone` feeds every Call button, the footer, JSON-LD, emails and llms.txt |
 | **Domain** | **lashlatelier.com — connected 28 Sept 2026.** Client's own GoDaddy account (renews 12 Feb 2027). **DNS is on Cloudflare** (nameservers `malcolm`/`melody.ns.cloudflare.com`, zone in Oziel's Cloudflare account for now — add Lisa or move it to her account): `A @ 216.150.1.1` and `CNAME www 0fe2a1fbbb6986c5.vercel-dns-016.com` are **Proxied** (orange); everything else is **DNS only**. SSL Full (strict), Always Use HTTPS. The other records are the client's **Microsoft 365 email** — keep them grey, never proxy or delete MX/TXT/SRV/autodiscover etc. ⚠️ SPF is `v=spf1 include:secureserver.net -all` (GoDaddy only) — likely should be `include:spf.protection.outlook.com`; confirm with the client first. |
 | **Status** | **Paid client.** Phase 1 (public site) live on lashlatelier.com (from `main`); phase 2 (booking + admin) built and switched **OFF** — client doesn't want it live yet |
 

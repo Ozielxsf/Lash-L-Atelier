@@ -31,7 +31,7 @@ of the Site after any change to these Terms constitutes your acceptance of the r
 The Site is operated by Lash L’Atelier.
 
 - **Email:** luvlashlatelier@gmail.com
-- **Phone:** (724) 467-3479
+- **Phone:** (412) 313-7987
 - **Address:** 26 Campbell Street, Avella, PA 15312
 
 If you have questions about these Terms, contact us using the details above.
@@ -213,5 +213,5 @@ natural disasters, outages, or failures of third-party services.
 Questions about these Terms may be directed to:
 
 **Lash L’Atelier**
-luvlashlatelier@gmail.com · (724) 467-3479
+luvlashlatelier@gmail.com · (412) 313-7987
 26 Campbell Street, Avella, PA 15312

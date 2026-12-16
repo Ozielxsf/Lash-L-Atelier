@@ -31,8 +31,8 @@ export const siteConfig = {
       : "https://lashlatelier.com"),
 
   phone: {
-    display: "(724) 467-3479",
-    e164: "+17244673479",
+    display: "(412) 313-7987",
+    e164: "+14123137987",
   },
   /**
    * The studio's public address (Oziel, 11 Oct 2026). Shown in the footer and

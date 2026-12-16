@@ -17,7 +17,7 @@ OUT = pathlib.Path(__file__).resolve().parent.parent / "content" / "legal"
 
 BUSINESS_NAME = "Lash L’Atelier"
 WEBSITE_URL = "lashlatelier.com"
-PHONE = "(724) 467-3479"
+PHONE = "(412) 313-7987"   # changed from (724) 467-3479 (Oziel, Dec 2026)
 EMAIL = "luvlashlatelier@gmail.com"   # public address (Oziel, 11 Oct 2026)
 ADDRESS = "26 Campbell Street, Avella, PA 15312"
 EFFECTIVE_DATE = "October 12, 2026"   # launch day (Oziel, Oct 2026)

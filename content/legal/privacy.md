@@ -23,7 +23,7 @@ Lash L’Atelier is the party responsible for the personal information collected
 Site (the "data controller" for users in applicable jurisdictions). You can reach us at:
 
 - **Email:** luvlashlatelier@gmail.com
-- **Phone:** (724) 467-3479
+- **Phone:** (412) 313-7987
 - **Address:** 26 Campbell Street, Avella, PA 15312
 
 ## 2. Information we collect
@@ -186,5 +186,5 @@ If you have questions or requests regarding this Privacy Policy or your personal
 contact:
 
 **Lash L’Atelier**
-luvlashlatelier@gmail.com · (724) 467-3479
+luvlashlatelier@gmail.com · (412) 313-7987
 26 Campbell Street, Avella, PA 15312
